@@ -2,9 +2,7 @@
 ## This repository is based on https://github.com/TG9541/stm8ef .
 The aim of this contribution is to get some peripheral hardware working.
 
-Thomas supplied a Makefile that gets you started with a minimal STM8S development board in no time:  
-> hook up a ST-link-V2 to your STM8 MINDEV board,  
-run "make" in terminal and you are ready to go.  
+Thomas supplied a Makefile that gets you started with a minimal STM8S development board in no time.  
 
 ## Files
 I2ISR:  interrupt service routine for I2C communication  
