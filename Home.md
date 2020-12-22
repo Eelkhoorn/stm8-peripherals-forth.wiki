@@ -28,8 +28,11 @@ IO:      GPIO manipulation
 ## Procedure
 
 Hook up a ST-link-V2 to your STM8 MINDEV board.  
+In terminal:  
 > $ git clone https://github.com/Eelkhoorn/stm8-peripherals-forth.git  
-$ cd stm8-peripherals-forth  
+$ cd stm8-peripherals-forth   
 $ make  
+  
+
   
 Now hook up a UART interface to the board and start playing. For further details visit https://github.com/TG9541/stm8ef . 
